@@ -4,6 +4,9 @@ A fast, zero-dependency AI coding assistant written in pure [Pony](https://ponyl
 
 PonyCoder connects directly to **OpenAI**, **Anthropic**, **Google Gemini**, and local **Ollama** models over native Pony `net` TCP/TLS sockets—streaming responses in real time, executing workspace file and shell tools safely with approval gates, and running either as an interactive terminal REPL or a headless CI tool.
 
+## Status
+
+PonyCoder is beta quality software that will change frequently. Expect breaking changes. That said, you should feel comfortable using it in your projects.
 ## Features
 
 - **Multi-Provider Support (`llmcore`):** Native drivers for OpenAI (`gpt-5.4`), Anthropic (`claude-sonnet-4-6`), Google Gemini (`gemini-2.5-pro`), and Ollama (`qwen3`), plus any OpenAI-compatible endpoint.
