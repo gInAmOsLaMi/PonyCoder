@@ -57,11 +57,17 @@ make test-agent
 make test-cli
 
 # Direct ponyc commands
-ponyc -Dopenssl_3 llmcore -o build && ./build/llmcore
-ponyc llmtools -o build && ./build/llmtools
-ponyc -Dopenssl_3 -p . llmagent -o build && ./build/llmagent
-ponyc -Dopenssl_3 -p . llmcli -o build && ./build/llmcli
-ponyc -Dopenssl_3 -p . . -o build
+ponyc -Dopenssl_3.0.x llmcore -o build && ./build/llmcore
+ponyc llmtools -o. build && ./build/llmtools
+ponyc -Dopenssl_3.0.x -p . llmagent -o build && ./build/llmagent
+ponyc -Dopenssl_3.0.x -p . llmcli -o build && ./build/llmcli
+ponyc -Dopenssl_3.0.x -p . . -o build
+
+ponyc -Dopenssl_4.0.x llmcore -o build && ./build/llmcore
+ponyc llmtools -o. build && ./build/llmtools
+ponyc -Dopenssl_4.0.x -p . llmagent -o build && ./build/llmagent
+ponyc -Dopenssl_4.0.x -p . llmcli -o build && ./build/llmcli
+ponyc -Dopenssl_4.0.x -p . . -o build
 ```
 
 ### 2. Optional Global Install
