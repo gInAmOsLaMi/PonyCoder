@@ -183,7 +183,9 @@ PonyCoder/
 ├── llmcore/         # HTTP/HTTPS & SSE/NDJSON transport, provider drivers, retries, CancelToken, metadata
 ├── llmtools/        # Tool schemas, multi-provider codecs, ToolRegistry, built-in FS/search/shell tools
 ├── llmagent/        # CoderAgent loop, AgentScratchpad (update_plan), context window compaction
-└── llmcli/          # CoderCLI REPL, arg/command parsers, config store, context loader, signal & subshell handlers
+├── llmcli/          # CoderCLI REPL, arg/command parsers, config store, context loader, signal & subshell handlers
+└── llmtui/          # CoderTUI REPL, Terminal User Interface
+
 ```
 
 ## Coding Conventions
