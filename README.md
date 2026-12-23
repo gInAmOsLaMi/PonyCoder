@@ -33,7 +33,8 @@ PonyCoder is beta quality software that will change frequently. Expect breaking 
 ## Prerequisites
 
 - **Pony compiler (`ponyc`):** `0.58+` (tested on `0.78.2`)
-- **OpenSSL 3:** Required for HTTPS provider endpoints (`-Dopenssl_3`)
+- **OpenSSL 3 :** Required for HTTPS provider endpoints (`-Dopenssl_3.0.x`)
+- **OpenSSL 4 :** Required for HTTPS provider endpoints (`-Dopenssl_4.0.x`)
 - **GNU Make** *(optional)*: For one-command builds, tests, and installation
 
 ## Quick Start
