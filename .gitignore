@@ -1,0 +1,12 @@
+.env
+.env.local
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+FORTESTCOMMAND.md
